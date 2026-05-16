@@ -1,0 +1,5 @@
+# Build artifact: rebuild with `zip ai-ask.skill SKILL.md company-context.md`
+*.skill
+
+# macOS noise
+.DS_Store
